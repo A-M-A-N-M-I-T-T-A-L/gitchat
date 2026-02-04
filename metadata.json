@@ -1,0 +1,5 @@
+{
+  "name": "GitChat",
+  "description": "A serverless chat application using GitHub commits as the message history backend, enhanced with Gemini AI for conversation summarization.",
+  "requestFramePermissions": []
+}
